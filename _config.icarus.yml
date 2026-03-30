@@ -3,11 +3,11 @@ version: 5.1.0
 # Icarus theme variant, can be "default" or "cyberpunk"
 variant: default
 # Path or URL to the website's logo
-logo: /img/logo.svg
+logo: false
 # Page metadata configurations
 head:
     # URL or path to the website's icon
-    favicon: /img/favicon.jpg
+    favicon: false
     # Web application manifests configuration
     # https://developer.mozilla.org/en-US/docs/Web/Manifest
     manifest:
@@ -198,7 +198,7 @@ widgets:
         # Author name
         author: u0_a138
         # Author title
-        author_title: 咕咕嘎嘎
+        author_title: Hello,world!
         # Author's current location
         location: 太阳系
         # URL or path to the avatar image
@@ -214,12 +214,12 @@ widgets:
             Github:
                 icon: fab fa-github
                 url: https://github.com/u0-a138
-            还没有Weibo:
+            还没有微博:
                 icon: fab fa-weibo
                 url: https://weibo.com/
-            Blog:
-                icon: fa fa-blog
-                usr: https://u0-a138.github.io
+            Mastodon:
+                icon: fab fa-mastodon
+                url: https://duwen.org/@u0_a138
             
     # Table of contents widget configurations
     -
@@ -256,6 +256,11 @@ widgets:
         # Where should the widget be placed, left sidebar or right sidebar
         position: left
         type: archives
+    #toc
+    -
+        type: toc
+        position: left
+
     # Tags widget configurations
     -
         # Where should the widget be placed, left sidebar or right sidebar
