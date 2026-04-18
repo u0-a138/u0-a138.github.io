@@ -61,7 +61,8 @@ ignore: null
 theme: icarus
 deploy:
   type: git
-  repo: https://github.com/u0-a138/u0-a138.github.io
+  repo: 
+    github: https://github.com/u0-a138/u0-a138.github.io
   branch: main
 permalink_pinyin:
   enable: true
