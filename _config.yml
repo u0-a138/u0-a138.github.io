@@ -1,12 +1,12 @@
-title: u0_a138的空间站
-subtitle: ''
-description: ''
+title: u0_a138's Notebook
+subtitle: ""
+description: ""
 keywords: null
 author: u0_a138
 language: zh-CN
 timezone: Asia/Shanghai
 url: http://u0-a138.github.io
-permalink: ':year/:month/:day/:title/'
+permalink: ":year/:month/:day/:title/"
 permalink_defaults: null
 pretty_urls:
   trailing_index: true
@@ -17,15 +17,15 @@ tag_dir: tags
 archive_dir: archives
 category_dir: categories
 code_dir: downloads/code
-i18n_dir: ':lang'
+i18n_dir: ":lang"
 skip_render: null
-new_post_name: ':title.md'
+new_post_name: ":title.md"
 default_layout: post
 titlecase: false
 external_link:
   enable: true
   field: site
-  exclude: ''
+  exclude: ""
 filename_case: 0
 render_drafts: false
 post_asset_folder: true
@@ -35,17 +35,17 @@ syntax_highlighter: highlight.js
 highlight:
   line_number: true
   auto_detect: false
-  tab_replace: ''
+  tab_replace: ""
   wrap: true
   hljs: false
 prismjs:
   preprocess: true
   line_number: true
-  tab_replace: ''
+  tab_replace: ""
 index_generator:
-  path: ''
+  path: ""
   per_page: 10
-  order_by: '-date'
+  order_by: "-date"
 default_category: uncategorized
 category_map: null
 tag_map: null
@@ -58,15 +58,15 @@ pagination_dir: page
 include: null
 exclude: null
 ignore: null
-theme: icarus
+theme: next
 deploy:
   type: git
-  repo: 
+  repo:
     github: https://github.com/u0-a138/u0-a138.github.io
   branch: main
 permalink_pinyin:
   enable: true
-  separator: '-' # default: '-'
+  separator: "-" # default: '-'
 
 githubEmojis:
 enable: true
@@ -79,4 +79,4 @@ admin:
   username: u0_a138
   password_hash: $2a$10$pevO.a8OIsWxTVI6kiu4MeFAGjXJ3gAg3UJn3qDwAwYO4T79lUiVe
   secret: fast7e8a
-  deployCommand: './hexo-deploy.sh'
+  deployCommand: "./hexo-deploy.sh"

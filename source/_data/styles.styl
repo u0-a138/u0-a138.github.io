@@ -1,0 +1,219 @@
+// Nord 配色变量
+$nord0  = #2E3440
+$nord1  = #3B4252
+$nord2  = #434C5E
+$nord3  = #4C566A
+$nord4  = #D8DEE9
+$nord5  = #E5E9F0
+$nord6  = #ECEFF4
+$nord7  = #88C0D0
+$nord8  = #81A1C1
+$nord9  = #5E81AC
+$nord10 = #BF616A
+$nord11 = #D08770
+$nord12 = #EBCB8B
+$nord13 = #A3BE8C
+$nord14 = #B48EAD
+
+// 深色背景（Nord 极夜）
+:root {
+  // 页面背景
+  --body-bg-color: $nord0
+  // 卡片/内容背景
+  --content-bg-color: $nord1
+  --card-bg-color: $nord1
+  // 文字颜色
+  --text-color: $nord4
+  --text-color-secondary: $nord5
+  // 链接颜色（Nord 北极冰蓝）
+  --link-color: $nord7
+  --link-hover-color: $nord8
+  // 边框与分割线
+  --border-color: $nord2
+  // 代码块背景（Nord 极夜更深一层）
+  --code-bg-color: $nord0
+  // 侧边栏（Gemini 特有）
+  --sidebar-bg-color: $nord0
+  --sidebar-nav-color: $nord4
+  --sidebar-nav-hover-color: $nord7
+  // 文章标题
+  --title-color: $nord5
+  // 引用块
+  --blockquote-color: $nord7
+  --blockquote-bg-color: $nord1
+  // 标签云颜色
+  --tag-color: $nord7
+  --tag-hover-color: $nord8
+  // 菜单项背景
+  --menu-item-bg-color: $nord2
+}
+
+// 标签云中的标签悬停
+.tag-cloud .tag-cloud-link {
+  &:hover {
+    color: $nord0 !important;
+    background: $nord7 !important;
+  }
+}
+
+// 目录激活项文字与下划线
+.post-toc .nav .active > a {
+  color: $nord7 !important;
+  border-bottom-color: $nord7 !important;
+}
+
+// "阅读全文"按钮
+.post-button .btn {
+  background: transparent !important;
+  color: $nord7 !important;
+  border: 1px solid $nord3 !important;
+  &:hover {
+    background: $nord7 !important;
+    color: $nord0 !important;
+    border-color: $nord7 !important;
+  }
+}
+
+// "文章目录 站点概览" 按钮
+.sidebar-toc-active .sidebar-nav-toc,
+.sidebar-overview-active .sidebar-nav-overview,
+.sidebar-nav-toc.active,
+.sidebar-nav-overview.active {
+  border-bottom-color: $nord7 !important;
+  color: $nord7 !important;
+  transition-delay: 0.2s;
+}
+
+.sidebar-nav-toc:hover,
+.sidebar-nav-overview:hover,
+.sidebar-nav li.sidebar-nav-toc a:hover,
+.sidebar-nav li.sidebar-nav-overview a:hover {
+  border-bottom-color: $nord7 !important;
+  color: $nord7 !important;
+}
+
+.sidebar-nav-toc,
+.sidebar-nav-overview,
+.sidebar-nav li.sidebar-nav-toc a,
+.sidebar-nav li.sidebar-nav-overview a {
+  border-bottom-color: transparent !important;
+  color: $nord4 !important;
+}
+
+// 侧边栏菜单项 Hover
+.menu-item a:hover {
+  background: $nord2 !important;
+  border-bottom-color: $nord7 !important;
+  color: $nord7 !important;
+}
+
+// 修复版权声明区域的红色边框
+.post-copyright ul {
+  border-left-color: #BF616A !important;
+  border-color: #BF616A !important;
+}
+
+
+// 表格整体
+.post-body table {
+  border-color: $nord2 !important;
+  background: $nord1 !important;  // #3B4252
+}
+
+// 表头
+.post-body thead {
+  background: $nord2 !important;  // #434C5E
+  color: $nord5 !important;  // #E5E9F0
+}
+
+// 表格行 - 奇数行
+.post-body tbody tr:nth-child(odd) {
+  background: $nord1 !important;  // #3B4252
+}
+
+// 表格行 - 偶数行
+.post-body tbody tr:nth-child(even) {
+  background: $nord0 !important;  // #2E3440
+}
+
+// 表格行悬停
+.post-body tbody tr:hover {
+  background: $nord2 !important;
+}
+
+// 表格单元格边框
+.post-body table td,
+.post-body table th {
+  border-color: $nord2 !important;
+  padding: 8px 12px;
+}
+
+// 表格滚动条
+.post-body table {
+  display: block;
+  overflow-x: auto;
+}
+.post-body table::-webkit-scrollbar {
+  height: 6px;
+}
+.post-body table::-webkit-scrollbar-track {
+  background: $nord0;
+}
+.post-body table::-webkit-scrollbar-thumb {
+  background: $nord2;
+  border-radius: 3px;
+}
+.post-body table::-webkit-scrollbar-thumb:hover {
+  background: $nord7;
+}
+
+
+// 代码块背景
+.highlight,
+pre {
+  background: $nord0 !important;  // #2E3440
+}
+
+// 行内代码
+.post-body code,
+code {
+  color: $nord7 !important;  // 冰蓝色文字
+  background: $nord1 !important;  // 深色背景
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.9em;
+  border: 1px solid $nord2 !important;  // 边框
+}
+
+// 代码块内的 code（不应用行内样式）
+.highlight code,
+pre code {
+  color: $nord4 !important;
+  background: $nord0 !important;  // 加上背景
+  display: block !important;       // 占满宽度
+  padding: 10px 15px !important;   // 内边距
+  border: none !important;
+  font-size: inherit;
+  line-height: 1.6 !important;
+  overflow-x: auto !important;     // 水平滚动
+  width: 100% !important;          // 占满宽度
+  box-sizing: border-box !important;
+}
+
+// 代码块语言标记
+.highlight .caption,
+.highlight figcaption,
+figure.highlight .caption {
+  font-size: 0.75em !important;
+  color: $nord4 !important;
+  background: $nord1 !important;
+  padding: 4px 12px !important;
+  border-bottom: 1px solid $nord2 !important;
+  border-radius: 4px 4px 0 0 !important;
+}
+
+.search-popup .search-input {
+  background: $nord0 !important;
+  color: $nord4 !important;
+  border-color: $nord2 !important;
+}
