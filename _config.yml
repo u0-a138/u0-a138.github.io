@@ -63,7 +63,7 @@ deploy:
   type: git
   repo:
     github: https://github.com/u0-a138/u0-a138.github.io
-  branch: main
+  branch: master
 permalink_pinyin:
   enable: true
   separator: "-" # default: '-'
