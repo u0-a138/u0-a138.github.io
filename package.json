@@ -37,7 +37,7 @@
     "hexo-util@0.1.7": true,
     "hexo-util@3.3.0": true,
     "hexo-util@2.7.0": true,
-    "hexo-util@4.0.0": true
+    "hexo-util@4.0.0": true,
     "hexo-theme-icarus": "^6.1.1",
     "hexo-theme-landscape": "^1.0.0",
     "hexo-wordcount": "^6.0.1"
