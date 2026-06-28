@@ -30,8 +30,6 @@ $nord14 = #B48EAD
   --link-hover-color: $nord8
   // 边框与分割线
   --border-color: $nord2
-  // 代码块背景（Nord 极夜更深一层）
-  --code-bg-color: $nord0
   // 侧边栏（Gemini 特有）
   --sidebar-bg-color: $nord0
   --sidebar-nav-color: $nord4
@@ -168,52 +166,45 @@ $nord14 = #B48EAD
 }
 
 
-// 代码块背景
-.highlight,
-pre {
-  background: $nord0 !important;  // #2E3440
-}
-
-// 行内代码
-.post-body code,
-code {
-  color: $nord7 !important;  // 冰蓝色文字
-  background: $nord1 !important;  // 深色背景
-  padding: 2px 6px;
-  border-radius: 4px;
-  font-size: 0.9em;
-  border: 1px solid $nord2 !important;  // 边框
-}
-
-// 代码块内的 code（不应用行内样式）
-.highlight code,
-pre code {
-  color: $nord4 !important;
-  background: $nord0 !important;  // 加上背景
-  display: block !important;       // 占满宽度
-  padding: 10px 15px !important;   // 内边距
-  border: none !important;
-  font-size: inherit;
-  line-height: 1.6 !important;
-  overflow-x: auto !important;     // 水平滚动
-  width: 100% !important;          // 占满宽度
-  box-sizing: border-box !important;
-}
-
-// 代码块语言标记
-.highlight .caption,
-.highlight figcaption,
-figure.highlight .caption {
-  font-size: 0.75em !important;
-  color: $nord4 !important;
-  background: $nord1 !important;
-  padding: 4px 12px !important;
-  border-bottom: 1px solid $nord2 !important;
-  border-radius: 4px 4px 0 0 !important;
-}
-
 .search-popup .search-input {
   background: $nord0 !important;
   color: $nord4 !important;
   border-color: $nord2 !important;
+}
+
+
+.sidebar-toggle:hover .toggle-line {
+  background: $nord7 !important;
+}
+
+.sidebar-toggle .toggle-line {
+  background: $nord4 !important;
+  transition: all 0.3s ease;
+}
+
+.back-to-top:hover {
+  color: $nord7 !important;
+}
+
+.back-to-top {
+  color: $nord4 !important;
+}
+
+.sidebar-toggle {
+  background: $nord2 !important;
+}
+
+.back-to-top {
+  background: $nord2 !important;
+}
+
+
+.sidebar, .sidebar-inner {
+  background: $nord0 !important;
+}
+
+
+.highlight, pre {
+  background: $nord0 !important;
+  border: none !important;
 }

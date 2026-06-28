@@ -10,7 +10,7 @@ He/Him
 China/Henan
 Learning Rustlang...
 
-## Tags
+# Tags
 Rust
 Niri
 Archlinux
@@ -18,7 +18,7 @@ GNOME
 VOCALOID
 Minecraft
 
-### Links
+# Links
 | Platform | Link|
 | :--- | :--- |
 | Matrix | [@u0_a138:tchncs.de](https://matrix.to/#/@u0_a138:tchncs.de) |
@@ -26,4 +26,4 @@ Minecraft
 | XMPP | [u0a138@5222.de](xmpp:u0a138@5222.de) |
 | Email | [echoawa@outlook.com](mailto:echoawa@outlook.com) |
 
-#### Orange🍊
+# Orange🍊
