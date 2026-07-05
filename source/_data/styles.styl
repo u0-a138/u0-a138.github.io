@@ -1,4 +1,3 @@
-// Nord 配色变量
 $nord0  = #2E3440
 $nord1  = #3B4252
 $nord2  = #434C5E
@@ -15,38 +14,26 @@ $nord12 = #EBCB8B
 $nord13 = #A3BE8C
 $nord14 = #B48EAD
 
-// 深色背景（Nord 极夜）
 :root {
-  // 页面背景
   --body-bg-color: $nord0
-  // 卡片/内容背景
   --content-bg-color: $nord1
   --card-bg-color: $nord1
-  // 文字颜色
   --text-color: $nord4
   --text-color-secondary: $nord5
-  // 链接颜色（Nord 北极冰蓝）
   --link-color: $nord7
   --link-hover-color: $nord8
-  // 边框与分割线
   --border-color: $nord2
-  // 侧边栏（Gemini 特有）
   --sidebar-bg-color: $nord0
   --sidebar-nav-color: $nord4
   --sidebar-nav-hover-color: $nord7
-  // 文章标题
   --title-color: $nord5
-  // 引用块
   --blockquote-color: $nord7
   --blockquote-bg-color: $nord1
-  // 标签云颜色
   --tag-color: $nord7
   --tag-hover-color: $nord8
-  // 菜单项背景
   --menu-item-bg-color: $nord2
 }
 
-// 标签云中的标签悬停
 .tag-cloud .tag-cloud-link {
   &:hover {
     color: $nord0 !important;
@@ -54,13 +41,11 @@ $nord14 = #B48EAD
   }
 }
 
-// 目录激活项文字与下划线
 .post-toc .nav .active > a {
   color: $nord7 !important;
   border-bottom-color: $nord7 !important;
 }
 
-// "阅读全文"按钮
 .post-button .btn {
   background: transparent !important;
   color: $nord7 !important;
@@ -72,7 +57,6 @@ $nord14 = #B48EAD
   }
 }
 
-// "文章目录 站点概览" 按钮
 .sidebar-toc-active .sidebar-nav-toc,
 .sidebar-overview-active .sidebar-nav-overview,
 .sidebar-nav-toc.active,
@@ -98,55 +82,45 @@ $nord14 = #B48EAD
   color: $nord4 !important;
 }
 
-// 侧边栏菜单项 Hover
 .menu-item a:hover {
   background: $nord2 !important;
   border-bottom-color: $nord7 !important;
   color: $nord7 !important;
 }
 
-// 修复版权声明区域的红色边框
 .post-copyright ul {
   border-left-color: #BF616A !important;
   border-color: #BF616A !important;
 }
 
-
-// 表格整体
 .post-body table {
   border-color: $nord2 !important;
-  background: $nord1 !important;  // #3B4252
-}
+  background: $nord1 !important;
+  }
 
-// 表头
 .post-body thead {
-  background: $nord2 !important;  // #434C5E
-  color: $nord5 !important;  // #E5E9F0
+  background: $nord2 !important;
+  color: $nord5 !important;
 }
 
-// 表格行 - 奇数行
 .post-body tbody tr:nth-child(odd) {
-  background: $nord1 !important;  // #3B4252
+  background: $nord1 !important;
 }
 
-// 表格行 - 偶数行
 .post-body tbody tr:nth-child(even) {
-  background: $nord0 !important;  // #2E3440
+  background: $nord0 !important;
 }
 
-// 表格行悬停
 .post-body tbody tr:hover {
   background: $nord2 !important;
 }
 
-// 表格单元格边框
 .post-body table td,
 .post-body table th {
   border-color: $nord2 !important;
   padding: 8px 12px;
 }
 
-// 表格滚动条
 .post-body table {
   display: block;
   overflow-x: auto;
