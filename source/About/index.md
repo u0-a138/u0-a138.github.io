@@ -1,5 +1,5 @@
 ---
-title: About
+title: Ingredients
 date: 2026-02-24 11:29:30
 type: "about"
 layout: "about"

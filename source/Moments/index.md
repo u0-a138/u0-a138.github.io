@@ -11,4 +11,4 @@ Niri终于更新了!
 ## 6.28  
 有点想用NoctaliaV5🙃
 ## 7.05  
-试了下Helix编辑器🤔
+NeoVim插件炸了。所以试了下Helix编辑器🤔

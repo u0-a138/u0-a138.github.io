@@ -100,7 +100,7 @@ open_graph:
 # External url should start with http:// or https://
 menu:
   Home: / || fa fa-home
-  About: /About/ || fa fa-user
+  Ingredients: /About/ || fa fa-list
   Tags: /Tags/ || fa fa-tags
   Moments: /Moments/ || fa fa-fan
   #categories: /categories/ || fa fa-th
