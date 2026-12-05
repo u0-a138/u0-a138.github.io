@@ -29,7 +29,7 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="http://u0-a138.github.io/2026/12/25/nai-wa-kai-fa-bi-ji/NodesView.png">
 <meta property="article:published_time" content="2026-12-25T08:23:00.000Z">
-<meta property="article:modified_time" content="2026-12-05T08:27:19.291Z">
+<meta property="article:modified_time" content="2026-12-05T08:29:22.062Z">
 <meta property="article:author" content="u0_a138">
 <meta property="article:tag" content="DevNote">
 <meta property="article:tag" content="Godot">
@@ -166,7 +166,7 @@
       <div class="sidebar-panel-container">
         <!--noindex-->
         <div class="post-toc-wrap sidebar-panel">
-            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E8%83%8C%E6%99%AF"><span class="nav-number">1.</span> <span class="nav-text">背景</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%85%B3%E4%BA%8E%E5%A5%B6%E8%9B%99"><span class="nav-number">1.1.</span> <span class="nav-text">关于奶蛙</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#TODO"><span class="nav-number">1.2.</span> <span class="nav-text">TODO</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E9%97%AE%E9%A2%98"><span class="nav-number">2.</span> <span class="nav-text">问题</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E8%A7%A3%E5%86%B3"><span class="nav-number">3.</span> <span class="nav-text">解决</span></a></li></ol></div>
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E8%83%8C%E6%99%AF"><span class="nav-number">1.</span> <span class="nav-text">背景</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%85%B3%E4%BA%8E%E5%A5%B6%E8%9B%99"><span class="nav-number">1.1.</span> <span class="nav-text">关于奶蛙</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#TODO"><span class="nav-number">1.2.</span> <span class="nav-text">TODO</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E9%97%AE%E9%A2%98"><span class="nav-number">2.</span> <span class="nav-text">问题</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E8%A7%A3%E5%86%B3"><span class="nav-number">3.</span> <span class="nav-text">解决</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%BC%AF%E8%B7%AF"><span class="nav-number">3.1.</span> <span class="nav-text">弯路</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%9C%9F%E6%AD%A3%E8%A7%A3%E5%86%B3"><span class="nav-number">3.2.</span> <span class="nav-text">真正解决</span></a></li></ol></li></ol></div>
         </div>
         <!--/noindex-->
 
@@ -258,7 +258,7 @@
         <i class="far fa-calendar-check"></i>
       </span>
       <span class="post-meta-item-text">更新于</span>
-      <time title="修改时间：2026-12-05 16:27:19" itemprop="dateModified" datetime="2026-12-05T16:27:19+08:00">2026-12-05</time>
+      <time title="修改时间：2026-12-05 16:29:22" itemprop="dateModified" datetime="2026-12-05T16:29:22+08:00">2026-12-05</time>
     </span>
 
   
@@ -275,7 +275,7 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">本文字数：</span>
-      <span>590</span>
+      <span>592</span>
     </span>
     <span class="post-meta-item" title="阅读时长">
       <span class="post-meta-item-icon">
@@ -320,9 +320,9 @@
 <li>向About添加内容</li>
 </ul>
 <h1 id="问题"><a href="#问题" class="headerlink" title="问题"></a>问题</h1><p>在按Close关闭Settings时，无论关于面板有没有打开都会倒放AboutSlideIn</p>
-<h1 id="解决"><a href="#解决" class="headerlink" title="解决"></a>解决</h1><p>如果 AboutSlideIn 没有在 上次SettingsPanelSlideIn播放后 倒放过：<br>这说明至少在上次打开Settings后，没有打开过About<br>	——这时再倒放AboutSlideIn是错误的</p>
+<h1 id="解决"><a href="#解决" class="headerlink" title="解决"></a>解决</h1><h2 id="弯路"><a href="#弯路" class="headerlink" title="弯路"></a>弯路</h2><p>如果 AboutSlideIn 没有在 上次SettingsPanelSlideIn播放后 倒放过：<br>这说明至少在上次打开Settings后，没有打开过About<br>	——这时再倒放AboutSlideIn是错误的</p>
 <p>这样问题变成了：<br>	怎样判定AboutSlideIn没有倒放过？<br>似乎没有什么方法来判定这个</p>
-<p>Wait<br>我问了LLM<br>A：为什么不存储一个变量呢</p>
+<h2 id="真正解决"><a href="#真正解决" class="headerlink" title="真正解决"></a>真正解决</h2><p>我问了LLM<br>A：为什么不存储一个变量呢</p>
 <p>？！！！！！<br>问题就这样解决了<br>我竟然没想到<br>😱🤓</p>
 <p><strong>END</strong></p>
 
