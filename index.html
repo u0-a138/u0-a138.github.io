@@ -248,7 +248,7 @@
         <i class="far fa-calendar-check"></i>
       </span>
       <span class="post-meta-item-text">更新于</span>
-      <time title="修改时间：2026-12-05 16:29:22" itemprop="dateModified" datetime="2026-12-05T16:29:22+08:00">2026-12-05</time>
+      <time title="修改时间：2026-12-05 16:43:58" itemprop="dateModified" datetime="2026-12-05T16:43:58+08:00">2026-12-05</time>
     </span>
 
   
@@ -258,7 +258,7 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">本文字数：</span>
-      <span>592</span>
+      <span>901</span>
     </span>
     <span class="post-meta-item" title="阅读时长">
       <span class="post-meta-item-icon">
@@ -307,6 +307,11 @@
 <h1 id="解决"><a href="#解决" class="headerlink" title="解决"></a>解决</h1><h2 id="弯路"><a href="#弯路" class="headerlink" title="弯路"></a>弯路</h2><p>如果 AboutSlideIn 没有在 上次SettingsPanelSlideIn播放后 倒放过：<br>这说明至少在上次打开Settings后，没有打开过About<br>	——这时再倒放AboutSlideIn是错误的</p>
 <p>这样问题变成了：<br>	怎样判定AboutSlideIn没有倒放过？<br>似乎没有什么方法来判定这个</p>
 <h2 id="真正解决"><a href="#真正解决" class="headerlink" title="真正解决"></a>真正解决</h2><p>我问了LLM<br>A：为什么不存储一个变量呢</p>
+<p>于是…<br>``</p>
+<figure class="highlight plaintext"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line"># about_slide_in.gd</span><br><span class="line"></span><br><span class="line"></span><br><span class="line">func _on_close_pressed() -&gt; void:</span><br><span class="line">	if $"../../ToggleAbout".about_opened == true:</span><br><span class="line">		play_backwards("slide_in")</span><br><span class="line"></span><br></pre></td></tr></tbody></table></figure>
+
+<figure class="highlight plaintext"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><span class="line"># toggle_about.gd</span><br><span class="line"></span><br><span class="line"></span><br><span class="line">var about_opened: bool = false</span><br><span class="line"></span><br><span class="line"></span><br><span class="line">func _on_toggled(toggled_on: bool) -&gt; void:</span><br><span class="line">	if toggled_on:</span><br><span class="line">		about_opened = true</span><br><span class="line">	else:</span><br><span class="line">		about_opened = false</span><br></pre></td></tr></tbody></table></figure>
+
 <p>？！！！！！<br>问题就这样解决了<br>我竟然没想到<br>😱🤓</p>
 <p><strong>END</strong></p>
 
@@ -1044,7 +1049,7 @@
     <span class="post-meta-item-icon">
       <i class="fa fa-chart-line"></i>
     </span>
-    <span title="站点总字数">23k</span>
+    <span title="站点总字数">24k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
