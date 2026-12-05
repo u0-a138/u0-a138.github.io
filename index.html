@@ -242,7 +242,7 @@
       <span class="post-meta-item-text">发表于</span>
       
 
-      <time title="创建时间：2026-12-05 16:23:00 / 修改时间：16:50:10" itemprop="dateCreated datePublished" datetime="2026-12-05T16:23:00+08:00">2026-12-05</time>
+      <time title="创建时间：2026-12-05 16:23:00 / 修改时间：16:55:16" itemprop="dateCreated datePublished" datetime="2026-12-05T16:23:00+08:00">2026-12-05</time>
     </span>
 
   
@@ -252,7 +252,7 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">本文字数：</span>
-      <span>889</span>
+      <span>950</span>
     </span>
     <span class="post-meta-item" title="阅读时长">
       <span class="post-meta-item-icon">
@@ -304,7 +304,7 @@
 <p>于是…</p>
 <figure class="highlight plaintext"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line"># about_slide_in.gd</span><br><span class="line"></span><br><span class="line"></span><br><span class="line">func _on_close_pressed() -&gt; void:</span><br><span class="line">	if $"../../ToggleAbout".about_opened == true:</span><br><span class="line">		play_backwards("slide_in")</span><br><span class="line"></span><br></pre></td></tr></tbody></table></figure>
 
-<figure class="highlight plaintext"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><span class="line"># toggle_about.gd</span><br><span class="line"></span><br><span class="line"></span><br><span class="line">var about_opened: bool = false</span><br><span class="line"></span><br><span class="line"></span><br><span class="line">func _on_toggled(toggled_on: bool) -&gt; void:</span><br><span class="line">	if toggled_on:</span><br><span class="line">		about_opened = true</span><br><span class="line">	else:</span><br><span class="line">		about_opened = false</span><br></pre></td></tr></tbody></table></figure>
+<figure class="highlight plaintext"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br></pre></td><td class="code"><pre><span class="line"># toggle_about.gd</span><br><span class="line"></span><br><span class="line"></span><br><span class="line">var about_opened: bool = false</span><br><span class="line"></span><br><span class="line"></span><br><span class="line">func _on_toggled(toggled_on: bool) -&gt; void:</span><br><span class="line">	if toggled_on:</span><br><span class="line">		about_opened = true</span><br><span class="line">	else:</span><br><span class="line">		about_opened = false</span><br><span class="line"></span><br><span class="line"></span><br><span class="line">func _on_close_pressed() -&gt; void:</span><br><span class="line">	button_pressed = false</span><br></pre></td></tr></tbody></table></figure>
 
 <p>？！！！！！<br>问题就这样解决了<br>我竟然没想到<br>😱🤓</p>
 <p><strong>END</strong></p>
